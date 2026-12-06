@@ -39,7 +39,7 @@ The following documentation describes the lab configuration and investigation ac
 
 Documentation covering the preparation and configuration of the Windows lab environment.
 
-[View Lab Setup Documentation](documentation/lab.setup.md)
+[View Lab Setup Documentation](documentation/lab-setup.md)
 
 ### Investigation 01 — Failed Interactive Logon
 
